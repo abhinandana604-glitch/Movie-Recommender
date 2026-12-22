@@ -1,0 +1,43 @@
+movieId,title,genres,description,rating
+1,Toy Story,Animation Comedy Family,toys come alive and a cowboy doll feels jealous of a new space toy friend,3.5
+2,Toy Story 2,Animation Comedy Family,toys rescue a cowboy doll stolen by a greedy collector,3.4
+3,Finding Nemo,Animation Adventure Family,a father fish crosses the ocean to find his lost son,3.3
+4,Up,Animation Adventure Family,an old man flies his house with balloons on an adventure with a boy,3.2
+5,Coco,Animation Family Music,a boy who loves music visits the land of the dead to find family,3.4
+6,Inside Out,Animation Family Comedy,emotions inside a young girl struggle as her family moves city,3.6
+7,The Lion King,Animation Family Drama,a lion cub flees after his father dies and returns to claim the kingdom,3.3
+8,Shrek,Animation Comedy Fantasy,an ogre and a talking donkey rescue a princess,3.4
+9,The Incredibles,Animation Action Family,a superhero family hides their powers then fights a villain,3.4
+10,Zootopia,Animation Comedy Crime,a rabbit police officer and a fox solve a missing animals case,3.2
+11,The Dark Knight,Action Crime Drama,batman fights the joker who spreads chaos in gotham city,3.5
+12,Batman Begins,Action Crime,bruce wayne trains and becomes batman to protect gotham city,3.4
+13,Iron Man,Action SciFi,an inventor builds a powered armor suit to fight weapons dealers,3.5
+14,The Avengers,Action SciFi Adventure,superheroes team up to stop an alien invasion of earth,3.4
+15,Mad Max Fury Road,Action Adventure SciFi,a desert chase to escape a tyrant in a ruined world,3.4
+16,John Wick,Action Crime Thriller,a retired assassin seeks revenge against a crime gang,3.5
+17,Gladiator,Action Drama History,a betrayed roman general fights as a slave for revenge,3.5
+18,Die Hard,Action Thriller,a police officer fights terrorists who seize a skyscraper,3.3
+19,Inception,SciFi Action Thriller,a thief enters dreams to plant an idea in a mind,3.7
+20,Interstellar,SciFi Drama Adventure,astronauts travel through a wormhole to save humanity and a father misses his daughter,3.5
+21,The Matrix,SciFi Action,a hacker learns reality is a computer simulation and fights machines,3.5
+22,The Martian,SciFi Adventure Drama,a stranded astronaut survives on mars using science,3.3
+23,Gravity,SciFi Thriller,an astronaut struggles to survive alone in space after an accident,3.4
+24,Arrival,SciFi Drama Mystery,a linguist learns an alien language to prevent war,3.4
+25,Jurassic Park,SciFi Adventure Thriller,cloned dinosaurs escape in an island theme park,3.4
+26,Avatar,SciFi Adventure Fantasy,a soldier joins an alien people to defend their planet,3.4
+27,The Godfather,Crime Drama,the son of a mafia boss takes over the family crime business,3.1
+28,Goodfellas,Crime Drama,the rise and fall of a young man in the mafia,3.2
+29,Pulp Fiction,Crime Thriller,linked stories of hitmen a boxer and criminals,3.4
+30,Se7en,Crime Mystery Thriller,two detectives hunt a serial killer who follows the seven sins,3.4
+31,The Shawshank Redemption,Drama Crime,a banker in prison keeps hope and plans escape through friendship,3.3
+32,Forrest Gump,Drama Romance,a simple man lives through historic events while loving his childhood friend,3.3
+33,Titanic,Romance Drama,a poor artist and a rich woman fall in love on a doomed ship,3.3
+34,The Notebook,Romance Drama,a young couple love each other across class and memory loss,3.3
+35,La La Land,Romance Music Drama,a musician and an actress fall in love while chasing dreams,3.3
+36,The Conjuring,Horror Mystery Thriller,paranormal investigators help a family haunted in their farmhouse,3.4
+37,Get Out,Horror Mystery Thriller,a man uncovers a disturbing secret while visiting his girlfriend's family,3.4
+38,A Quiet Place,Horror Thriller SciFi,a family survives in silence from creatures that hunt by sound,3.3
+39,The Hangover,Comedy,friends search for a missing groom after a wild party,3.3
+40,3 Idiots,Comedy Drama,three engineering college friends challenge pressure in education,3.4
+41,The Lord of the Rings,Fantasy Adventure Action,a hobbit travels to destroy a powerful ring,3.5
+42,Harry Potter,Fantasy Adventure Family,a boy discovers he is a wizard and attends a magic school,3.4
